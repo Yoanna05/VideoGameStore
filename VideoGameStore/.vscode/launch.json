@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "VideoGameStore",
+            "request": "launch",
+            "mainClass": "GameStore",
+            "cwd": "${workspaceFolder}",
+            "vmArgs": "-Djava.library.path=\"${workspaceFolder}/lib\""
+        }
+    ]
+}
